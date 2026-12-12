@@ -1,0 +1,36 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-12 19:00:38,837 [    INFO] Validating 6 files
+2026-12-12 19:00:39,695 [    INFO] [1/6] sub-164/sub-164_ses-20200124T161514_image+ophys/dfbe7f63-8653-4084-aa84-c282ffcd7871_external_file_0.mkv: OK
+2026-12-12 19:00:50,377 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:00:50,378 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:00:50,416 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:00:50,578 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:00:50,806 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:00:54,829 [    INFO] [2/6] sub-8/sub-8_ses-20200204T180138_ophys.nwb: 2 issues
+2026-12-12 19:00:55,172 [    INFO] [3/6] sub-7/sub-7_ses-20200213T113524_ophys.nwb: 2 issues
+2026-12-12 19:00:55,323 [    INFO] [4/6] sub-163/sub-163_ses-20200212T160655_ophys.nwb: 2 issues
+2026-12-12 19:00:55,325 [    INFO] [5/6] sub-164/sub-164_ses-20200124T161514_image+ophys.nwb: 3 issues
+2026-12-12 19:00:55,424 [    INFO] [6/6] sub-9/sub-9_ses-20200204T154200_ophys.nwb: 2 issues
+2026-12-12 19:00:55,965 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 17
+By severity:
+  ERROR: 6
+  WARNING: 5
+  INFO: 6
+By validator:
+  nwbinspector: 11
+  dandi: 6
+By standard:
+  N/A: 11
+  DANDI-LAYOUT: 6
+2026-12-12 19:00:55,965 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-19.00.36Z-3863.log
+2026-12-12 19:00:56,666 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-19.00.56Z-6262.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
